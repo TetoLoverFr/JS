@@ -1,8 +1,8 @@
 // Tehtävä 1: Esittely
 let etunimi,ika,kaupunki;
-etunimi="Aino";
-ika=21;
-kaupunki="Oulu";
+etunimi="Markus";
+ika=17;
+kaupunki="Helsinki";
 // Tähän tulostus: Olen Aino, 21 vuotta, Oulusta. Esim.
 console.log("Olen "+etunimi+", ");
 
